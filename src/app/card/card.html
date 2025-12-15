@@ -1,0 +1,10 @@
+<div class="card-container d-flex flex-wrap justify-content-center">
+  <div class="card m-2" *ngFor="let item of products">
+    <img [src]="item.thumbnail" alt="Product Image" class="card-img-top" height="200"/>
+    <div class="card-body">
+      <h5 class="card-title">{{item.title}}</h5>
+      <p class="card-text">${{item.price}}</p>
+      <a [routerLink]="['/singlelistview', item.id]" class="btn btn-primary">View</a>
+    </div>
+  </div>
+</div>
